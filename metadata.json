@@ -1,0 +1,7 @@
+{
+  "name": "c Mood 'n Stress Scale Expert System",
+  "description": "An AI-powered mental health assessment tool using the Perceived Stress Scale, providing personalized insights and professional resource connections.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
